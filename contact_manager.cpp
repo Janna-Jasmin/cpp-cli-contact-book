@@ -16,7 +16,7 @@ struct Contact {
     string address;
 };
 
-const string FILENAME = "contacts.txt";
+const string FILENAME = "contacts.csv";
 
 // Helper: Convert string to lowercase for case-insensitive search
 string toLower(const string& str) {
